@@ -58,9 +58,9 @@ export const characters: Character[] = [
   },
   {
     src: "/images/beaver-and-bird.jpg",
-    name: "Beaver & Pink Bird",
+    name: "Myth Mary & Beaver",
     caption: "Two BABES friends visiting Party Park.",
-    alt: "A costumed beaver in glasses, a red bonnet and apron standing next to a big pink bird with yellow feet, in front of a painted park mural.",
+    alt: "A costumed beaver in glasses, a red bonnet and apron standing next to Myth Mary, a big pink bird with yellow feet, in front of a painted park mural.",
     trim: { top: 3.2, bottom: 4.3 },
   },
 ];
