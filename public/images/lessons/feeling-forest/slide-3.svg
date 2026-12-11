@@ -1,26 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
-  <rect width="800" height="600" fill="#fdf0d8"/>
-  
-  
-  <circle cx="220" cy="230" r="70" fill="#ffd66b" stroke="#241e3a" stroke-width="6"/>
-  <circle cx="196.66666666666666" cy="216" r="7.777777777777778" fill="#241e3a"/>
-  <circle cx="243.33333333333334" cy="216" r="7.777777777777778" fill="#241e3a"/>
-  <path d="M176 250 Q220 300 264 250" stroke="#241e3a" stroke-width="6" fill="none" stroke-linecap="round"/>
-  
-  <circle cx="580" cy="230" r="70" fill="#9fd4f7" stroke="#241e3a" stroke-width="6"/>
-  <circle cx="556.6666666666666" cy="216" r="7.777777777777778" fill="#241e3a"/>
-  <circle cx="603.3333333333334" cy="216" r="7.777777777777778" fill="#241e3a"/>
-  <path d="M536 285 Q580 240 624 285" stroke="#241e3a" stroke-width="6" fill="none" stroke-linecap="round"/>
-  
-  <circle cx="220" cy="400" r="70" fill="#f6a08a" stroke="#241e3a" stroke-width="6"/>
-  <circle cx="196.66666666666666" cy="386" r="7.777777777777778" fill="#241e3a"/>
-  <circle cx="243.33333333333334" cy="386" r="7.777777777777778" fill="#241e3a"/>
-  <path d="M176 430 L264 430" stroke="#241e3a" stroke-width="6" fill="none" stroke-linecap="round"/>
-  
-  <circle cx="580" cy="400" r="70" fill="#c8b6f0" stroke="#241e3a" stroke-width="6"/>
-  <circle cx="556.6666666666666" cy="386" r="7.777777777777778" fill="#241e3a"/>
-  <circle cx="603.3333333333334" cy="386" r="7.777777777777778" fill="#241e3a"/>
-  <path d="M536 435 Q580 395 624 435" stroke="#241e3a" stroke-width="6" fill="none" stroke-linecap="round"/>
-  <text x="400" y="538" text-anchor="middle" font-family="Nunito, Baloo 2, Verdana, sans-serif" font-size="42" font-weight="700" fill="#241e3a">Slide 3 · Happy, sad, mad, scared</text>
-  <text x="400" y="576" text-anchor="middle" font-family="Nunito, Baloo 2, Verdana, sans-serif" font-size="22" fill="#514a6b">Placeholder illustration — swap me out</text>
+  <rect width="800" height="600" fill="#d7f0d0"/>
+  <circle cx="400" cy="100" r="52" fill="#ffffff" opacity="0.55"/>
+  <path d="M690 98 L694 106 L702 110 L694 114 L690 122 L686 114 L678 110 L686 106 Z" fill="#fff" opacity="0.8"/>
+  <path d="M600 58 L604 66 L612 70 L604 74 L600 82 L596 74 L588 70 L596 66 Z" fill="#fff" opacity="0.8"/>
+  <path d="M720 198 L724 206 L732 210 L724 214 L720 222 L716 214 L708 210 L716 206 Z" fill="#fff" opacity="0.8"/>
+  <path d="M80 218 L84 226 L92 230 L84 234 L80 242 L76 234 L68 230 L76 226 Z" fill="#fff" opacity="0.8"/>
+  <path d="M300 58 L304 66 L312 70 L304 74 L300 82 L296 74 L288 70 L296 66 Z" fill="#fff" opacity="0.8"/>
+  <path d="M0 430 Q200 324 400 420 T800 400 L800 600 L0 600 Z" fill="#8fce87"/>
+  <path d="M0 500 Q220 400 440 500 T800 480 L800 600 L0 600 Z" fill="#63b56a" opacity="0.9"/>
+  <g fill="#3f9b5c"><ellipse cx="110" cy="330" rx="62" ry="80"/><ellipse cx="690" cy="320" rx="66" ry="84"/></g>
+  <rect x="100" y="395" width="22" height="75" rx="9" fill="#8a5a35"/>
+  <rect x="680" y="388" width="22" height="80" rx="9" fill="#8a5a35"/>
+  <ellipse cx="400" cy="505" rx="170" ry="18" fill="#241e3a" opacity="0.12"/>
+  <g transform="translate(400 330)">
+    <path d="M0 95 C-150 0 -120 -120 -45 -110 C-15 -106 0 -80 0 -65 C0 -80 15 -106 45 -110 C120 -120 150 0 0 95 Z" fill="#e5484d" stroke="#241e3a" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M-62 -70 Q-90 -60 -88 -30" stroke="#fff" stroke-width="10" stroke-linecap="round" fill="none" opacity="0.7"/>
+    <path d="M0 95 L0 150" stroke="#8a5a35" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="-34" cy="138" rx="30" ry="13" fill="#3f9b5c" transform="rotate(-25 -34 138)"/>
+    <ellipse cx="34" cy="128" rx="30" ry="13" fill="#3f9b5c" transform="rotate(25 34 128)"/>
+  </g>
+  <rect x="300" y="548" width="200" height="34" rx="17" fill="#ffffff" opacity="0.85"/>
+  <text x="400" y="571" text-anchor="middle" font-family="Nunito, Verdana, sans-serif" font-size="17" font-weight="700" fill="#514a6b">Placeholder art</text>
 </svg>

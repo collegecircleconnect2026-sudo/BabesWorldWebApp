@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 
-import LessonViewer from "@/components/LessonViewer";
+import LessonGate from "@/components/LessonGate";
 import type { Lesson } from "@/data/lessons";
 
 type LessonTabsProps = {
@@ -32,7 +32,7 @@ export default function LessonTabs({ entries }: LessonTabsProps) {
     <div>
       <div
         role="tablist"
-        aria-label="Sample lessons"
+        aria-label="Lessons"
         onKeyDown={handleKeyDown}
         className="mx-auto grid grid-cols-3 gap-1.5 rounded-3xl bg-white/70 p-1.5 shadow-sm ring-1 ring-navy/10 sm:flex sm:w-fit sm:rounded-full"
       >
@@ -72,7 +72,7 @@ export default function LessonTabs({ entries }: LessonTabsProps) {
         aria-labelledby={`lesson-tab-${current.lesson.id}`}
         className="mt-8 overflow-hidden rounded-blob bg-white shadow-xl ring-1 ring-navy/10"
       >
-        <LessonViewer key={current.lesson.id} lesson={current.lesson} />
+        <LessonGate key={current.lesson.id} lesson={current.lesson} />
       </div>
     </div>
   );

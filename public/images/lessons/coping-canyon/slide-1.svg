@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <rect width="800" height="600" fill="#fbe3cf"/>
+  <circle cx="140" cy="100" r="52" fill="#ffffff" opacity="0.55"/>
+  <path d="M110 78 L114 86 L122 90 L114 94 L110 102 L106 94 L98 90 L106 86 Z" fill="#fff" opacity="0.8"/>
+  <path d="M690 98 L694 106 L702 110 L694 114 L690 122 L686 114 L678 110 L686 106 Z" fill="#fff" opacity="0.8"/>
+  <path d="M200 138 L204 146 L212 150 L204 154 L200 162 L196 154 L188 150 L196 146 Z" fill="#fff" opacity="0.8"/>
+  <path d="M720 198 L724 206 L732 210 L724 214 L720 222 L716 214 L708 210 L716 206 Z" fill="#fff" opacity="0.8"/>
+  <path d="M520 128 L524 136 L532 140 L524 144 L520 152 L516 144 L508 140 L516 136 Z" fill="#fff" opacity="0.8"/>
+  <path d="M300 58 L304 66 L312 70 L304 74 L300 82 L296 74 L288 70 L296 66 Z" fill="#fff" opacity="0.8"/>
+  <path d="M0 430 Q200 308 400 420 T800 400 L800 600 L0 600 Z" fill="#e8b48a"/>
+  <path d="M0 500 Q220 400 440 500 T800 480 L800 600 L0 600 Z" fill="#c98652" opacity="0.9"/>
+  
+  <ellipse cx="400" cy="505" rx="170" ry="18" fill="#241e3a" opacity="0.12"/>
+  <g transform="translate(400 330)">
+    <polygon points="-170,120 -40,-110 40,10 80,-50 170,120" fill="#b5652f" stroke="#241e3a" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="-40,-110 -72,-52 -52,-60 -40,-44 -22,-62 -8,-54" fill="#fff"/>
+    <path d="M-120 120 Q-60 60 -10 90 T70 40 T150 120" stroke="#ffd66b" stroke-width="9" fill="none" stroke-dasharray="4 18" stroke-linecap="round"/>
+    <circle cx="-10" cy="88" r="14" fill="#e5484d" stroke="#241e3a" stroke-width="4"/>
+  </g>
+  <rect x="300" y="548" width="200" height="34" rx="17" fill="#ffffff" opacity="0.85"/>
+  <text x="400" y="571" text-anchor="middle" font-family="Nunito, Verdana, sans-serif" font-size="17" font-weight="700" fill="#514a6b">Placeholder art</text>
+</svg>

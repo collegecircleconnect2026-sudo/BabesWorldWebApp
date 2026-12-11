@@ -5,11 +5,19 @@ import { getLesson } from "@/data/lessons";
 import { worlds } from "@/data/worlds";
 
 /**
- * Shows the sample lessons inline on the page (the same viewer the map
- * pop-up uses), with a tab for every world that has a lesson.
+ * Which lessons get a tab in this section (every other lesson opens from the
+ * map). Use world ids from `src/data/worlds.ts`.
+ */
+const featuredWorldIds = ["feeling-forest", "decision-delta", "helping-harbor"];
+
+/**
+ * Shows the featured lessons inline on the page (the same viewer the map
+ * pop-up uses). Lessons are members-only: visitors see a lock screen until
+ * they enter an access key.
  */
 export default function LessonSection() {
-  const entries = worlds.flatMap((world) => {
+  const featured = worlds.filter((world) => featuredWorldIds.includes(world.id));
+  const entries = featured.flatMap((world) => {
     const lesson = getLesson(world.lessonId);
     return lesson ? [{ worldName: world.name, icon: world.icon, lesson }] : [];
   });
@@ -26,7 +34,7 @@ export default function LessonSection() {
       <div className="mx-auto max-w-3xl">
         <SectionHeading
           id="lesson-heading"
-          eyebrow={`${entries.length} sample lessons · each with a quiz`}
+          eyebrow={`🔒 Members-only lessons · ${worlds.filter((w) => w.lessonId).length} stops on the map`}
           title={site.sections.lesson.title}
           intro={site.sections.lesson.intro}
         />

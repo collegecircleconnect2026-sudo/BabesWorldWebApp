@@ -78,7 +78,7 @@ export const worlds = [
     blurb:
       "A steep, rocky pass where kids practise healthy ways to handle hard days instead of bottling them up.",
     icon: "⛰️",
-    lessonId: null,
+    lessonId: "coping-canyon",
     accent: "canyon",
   },
   {
@@ -87,7 +87,7 @@ export const worlds = [
     blurb:
       "The winding red roads that criss-cross BABES World — every fork is a chance to stop, think and choose well.",
     icon: "🛤️",
-    lessonId: null,
+    lessonId: "divergent-paths",
     accent: "crimson",
   },
   {
@@ -109,7 +109,7 @@ export const worlds = [
     blurb:
       "A gift-wrapped house of good habits — where awareness starts early, before problems ever do.",
     icon: "🎁",
-    lessonId: null,
+    lessonId: "prevention-place",
     accent: "crimson",
   },
 
@@ -120,7 +120,7 @@ export const worlds = [
     blurb:
       "Counselors and health professionals who bring BABES lessons into clinics and care settings.",
     icon: "🩺",
-    lessonId: null,
+    lessonId: "clinicians",
     accent: "sky",
   },
   {
@@ -129,7 +129,7 @@ export const worlds = [
     blurb:
       "Teachers who weave BABES into their classrooms, from preschool circle time through 12th grade.",
     icon: "🍎",
-    lessonId: null,
+    lessonId: "educators",
     accent: "canyon",
   },
   {
@@ -138,7 +138,7 @@ export const worlds = [
     blurb:
       "The kids' own journey through BABES World — stories, puppets and games that make life skills stick.",
     icon: "🎒",
-    lessonId: null,
+    lessonId: "childrens-adventure",
     accent: "rose",
   },
   {
@@ -147,7 +147,7 @@ export const worlds = [
     blurb:
       "Neighbours, volunteers and local champions who carry the prevention message beyond the classroom.",
     icon: "📣",
-    lessonId: null,
+    lessonId: "community-activists",
     accent: "forest",
   },
 
@@ -158,7 +158,7 @@ export const worlds = [
     blurb:
       "A long boardwalk over deep water where kids practise saying 'no thanks' — and still keeping their friends.",
     icon: "🎣",
-    lessonId: null,
+    lessonId: "peer-pressure-pier",
     accent: "grape",
   },
 
@@ -169,7 +169,7 @@ export const worlds = [
     blurb:
       "Where good choices get celebrated — badges, cheers and prizes for every brave step.",
     icon: "🎉",
-    lessonId: null,
+    lessonId: "prizes-galore",
     accent: "rose",
   },
   {
@@ -178,7 +178,7 @@ export const worlds = [
     blurb:
       "Balloons, games and big feelings — a place to practise safe, healthy fun together.",
     icon: "🎈",
-    lessonId: null,
+    lessonId: "party-park",
     accent: "rose",
   },
   {
@@ -187,7 +187,7 @@ export const worlds = [
     blurb:
       "Where older students become leaders — training teens to mentor younger kids through BABES World.",
     icon: "🎓",
-    lessonId: null,
+    lessonId: "teen-institute",
     accent: "sunshine",
   },
   {
@@ -196,7 +196,7 @@ export const worlds = [
     blurb:
       "A bright little town where healthy habits and good choices become everyday routines.",
     icon: "🏙️",
-    lessonId: null,
+    lessonId: "safe-city",
     accent: "sky",
   },
 
@@ -207,7 +207,7 @@ export const worlds = [
     blurb:
       "The rainbow that ties it all together: Government, Business, Media, Churches, Social Agencies, Schools and Families — every arc leading to the goal of a Drug Free Community.",
     icon: "🌈",
-    lessonId: null,
+    lessonId: "building-a-community",
     accent: "rainbow",
   },
 ] as const satisfies readonly World[];

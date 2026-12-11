@@ -3,12 +3,13 @@
 import { useRef, useState } from "react";
 
 import ComingSoon from "@/components/ComingSoon";
-import LessonViewer from "@/components/LessonViewer";
+import LessonGate from "@/components/LessonGate";
 import MapScene from "@/components/MapScene";
 import Modal from "@/components/Modal";
 import SectionHeading from "@/components/SectionHeading";
 import { site } from "@/config/site";
 import { getLesson } from "@/data/lessons";
+import { useMemberAccess } from "@/lib/memberAccess";
 import { mapArtwork, mapButtons } from "@/data/mapButtons";
 import { accentClasses, getWorld, worlds } from "@/data/worlds";
 
@@ -39,9 +40,6 @@ const places = mapButtons.flatMap((button) => {
   return world ? [{ ...button, world }] : [];
 });
 
-/** How many places on the map open a real lesson. */
-const liveCount = places.filter((place) => place.world.lessonId).length;
-
 /** The featured "Start here" place: the first one with a lesson. */
 const startId = places.find((place) => place.world.lessonId)?.id;
 
@@ -71,6 +69,7 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
   /** Flips to true if the artwork file fails to load, showing the drawn map. */
   const [artworkMissing, setArtworkMissing] = useState(!hasMapArtwork);
   const markerRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const { unlocked } = useMemberAccess();
 
   const activeWorld = activeId ? getWorld(activeId) : undefined;
   const activeLesson = getLesson(activeWorld?.lessonId);
@@ -100,7 +99,8 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
   }
 
   function statusLabel(hasLesson: boolean) {
-    return hasLesson ? "sample lesson ready" : "opens in the full platform";
+    if (!hasLesson) return "opens in the full platform";
+    return unlocked ? "lesson unlocked" : "members-only lesson";
   }
 
   return (
@@ -112,7 +112,7 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
       <div className="mx-auto max-w-6xl">
         <SectionHeading
           id="worlds-heading"
-          eyebrow={`${liveCount} of ${places.length} stops open in this demo`}
+          eyebrow={`${places.length} stops · lessons unlock with a member key`}
           title={site.sections.worlds.title}
           intro={site.sections.worlds.intro}
         />
@@ -153,7 +153,7 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
                 <li
                   key={place.id}
                   className={`absolute hover:z-20 focus-within:z-20 ${
-                    hasLesson ? "z-10" : ""
+                    isStart ? "z-10" : ""
                   }`}
                   style={{ left: `${place.x}%`, top: `${place.y}%` }}
                 >
@@ -165,7 +165,7 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
                     onClick={() => setActiveId(place.id)}
                     aria-label={`${place.label} — ${statusLabel(hasLesson)}`}
                     className={`${markerBase} ${
-                      hasLesson ? markerFeatured : markerRegular
+                      isStart ? markerFeatured : markerRegular
                     }`}
                   >
                     {/* A soft pulse draws the eye to the live lesson. */}
@@ -241,12 +241,16 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
                     </span>
                     <span
                       className={`mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-xs font-bold ${
-                        hasLesson
+                        hasLesson && unlocked
                           ? "bg-mint/15 text-mint"
                           : "bg-ink/5 text-ink-soft"
                       }`}
                     >
-                      {hasLesson ? "✨ Sample lesson ready" : "Full platform"}
+                      {!hasLesson
+                        ? "Full platform"
+                        : unlocked
+                          ? "🔓 Lesson unlocked"
+                          : "🔒 Members only"}
                     </span>
                   </span>
                 </button>
@@ -264,7 +268,7 @@ export default function WorldMap({ hasMapArtwork }: WorldMapProps) {
       >
         {activeWorld &&
           (activeLesson ? (
-            <LessonViewer lesson={activeLesson} onClose={close} />
+            <LessonGate lesson={activeLesson} onClose={close} />
           ) : (
             <ComingSoon
               world={activeWorld}
