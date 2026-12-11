@@ -281,11 +281,575 @@ const decisionDelta: Lesson = {
   wrapUp: "Stop, think, choose — you are the captain of your own canoe.",
 };
 
+/* =============================================================================
+ * PLACEHOLDER LESSONS — one for every other stop on the map.
+ * These are short stand-ins (3 slides + 2 quiz questions) until the real
+ * BABES curriculum is loaded. Replace the words, add slides, swap the art.
+ * `art("coping-canyon", 1, "...")` points at
+ * public/images/lessons/coping-canyon/slide-1.svg.
+ * ============================================================================= */
+
+function art(worldId: string, n: number, alt: string) {
+  return {
+    src: `/images/lessons/${worldId}/slide-${n}.svg`,
+    alt: `Placeholder illustration: ${alt}`,
+  };
+}
+
+const copingCanyon: Lesson = {
+  id: "coping-canyon",
+  title: "Climbing Through Hard Days",
+  subtitle: "Coping Canyon · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Coping Canyon",
+      body: "Some days feel steep and rocky, like climbing a canyon wall. Everybody has hard days — and everybody can learn ways to climb through them.",
+      prompt: "What makes a day feel hard for you?",
+      image: art("coping-canyon", 1, "a tall rocky canyon under a bright sun"),
+    },
+    {
+      title: "Healthy ways to cope",
+      body: "When things get hard, we can take slow breaths, go for a walk, draw, listen to music or talk to someone we trust. These are healthy ways to cope.",
+      prompt: "Which healthy way would you try first?",
+      image: art("coping-canyon", 2, "a child taking a deep breath on a canyon trail"),
+    },
+    {
+      title: "Don't bottle it up",
+      body: "Hiding hard feelings is like carrying heavy rocks in your backpack. Sharing them with a helper makes the climb lighter.",
+      prompt: "Who could help you carry a heavy feeling?",
+      image: art("coping-canyon", 3, "a backpack being emptied of heavy rocks"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Which is a healthy way to cope with a hard day?",
+      choices: ["Take slow, deep breaths", "Keep it all inside", "Break something"],
+      answer: 0,
+      explain: "Slow breaths calm your body so you can think clearly.",
+    },
+    {
+      question: "Why should we share hard feelings?",
+      choices: ["It makes them lighter to carry", "It doesn't help at all"],
+      answer: 0,
+      explain: "Talking with a helper makes big feelings smaller.",
+    },
+  ],
+  wrapUp: "Every hard day can be climbed one healthy step at a time.",
+};
+
+const divergentPaths: Lesson = {
+  id: "divergent-paths",
+  title: "Which Way Should I Go?",
+  subtitle: "Divergent Paths · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Divergent Paths",
+      body: "The red roads of BABES World split again and again. Each fork in the road is a choice — and different paths lead to different places.",
+      prompt: "Can you think of a time you had to choose?",
+      image: art("divergent-paths", 1, "a signpost where two roads split"),
+    },
+    {
+      title: "Look down the road",
+      body: "Before you pick a path, look ahead. Ask: Where does this path lead? Will it keep me safe and healthy?",
+      prompt: "What might be at the end of a healthy path?",
+      image: art("divergent-paths", 2, "a child looking down a winding road"),
+    },
+    {
+      title: "It's never too late to turn around",
+      body: "If you notice you are on a path that doesn't feel right, you can stop and turn around. Choosing a better path is always brave.",
+      prompt: "Who can help you find your way back?",
+      image: art("divergent-paths", 3, "a child turning back toward a bright road"),
+    },
+  ],
+  quiz: [
+    {
+      question: "What should you do at a fork in the road?",
+      choices: ["Look ahead and think", "Run without looking"],
+      answer: 0,
+      explain: "Looking ahead helps you pick the path that's right for you.",
+    },
+    {
+      question: "You took a path that doesn't feel right. What can you do?",
+      choices: ["Keep going anyway", "Stop and turn around"],
+      answer: 1,
+      explain: "It's never too late to choose a better path.",
+    },
+  ],
+  wrapUp: "Every fork in the road is a chance to choose well.",
+};
+
+const preventionPlace: Lesson = {
+  id: "prevention-place",
+  title: "Good Habits, Starting Now",
+  subtitle: "Prevention Place · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Prevention Place",
+      body: "Prevention means stopping a problem before it starts. Good habits are like gifts we give our future selves.",
+      prompt: "What is one good habit you already have?",
+      image: art("prevention-place", 1, "a gift-wrapped house with a bow on top"),
+    },
+    {
+      title: "Taking care of my body",
+      body: "Healthy food, water, sleep and play keep our bodies strong. Medicine only comes from a trusted grown-up, never from a friend or a stranger.",
+      prompt: "Who is allowed to give you medicine?",
+      image: art("prevention-place", 2, "a glass of water, an apple and a bed"),
+    },
+    {
+      title: "Saying no to harmful things",
+      body: "Some things — like cigarettes, vaping, alcohol and drugs — can hurt growing bodies and brains. We can say no and walk away.",
+      prompt: 'Practise saying: "No thanks, that\'s not for me."',
+      image: art("prevention-place", 3, "a child confidently holding up a hand to say no"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Who should give you medicine?",
+      choices: ["A friend at school", "A trusted grown-up", "Anyone who offers"],
+      answer: 1,
+      explain: "Only trusted grown-ups, like a parent or nurse, give medicine.",
+    },
+    {
+      question: "What does prevention mean?",
+      choices: ["Stopping a problem before it starts", "Fixing a problem later"],
+      answer: 0,
+      explain: "Good habits now help prevent problems later.",
+    },
+  ],
+  wrapUp: "Good habits today are a gift to your future self.",
+};
+
+const clinicians: Lesson = {
+  id: "clinicians",
+  title: "BABES in Care Settings",
+  subtitle: "Clinicians · placeholder guide for grown-ups · about 4 minutes",
+  slides: [
+    {
+      title: "For counselors and clinicians",
+      body: "BABES gives counselors and health professionals a friendly, story-based way to talk with children about feelings, choices and staying healthy.",
+      prompt: "Where could BABES fit into your sessions?",
+      image: art("clinicians", 1, "a clipboard with a heart on it"),
+    },
+    {
+      title: "Start with the characters",
+      body: "Buttons, Bows and friends help children open up. Kids often find it easier to talk about a puppet's feelings before their own.",
+      prompt: "Which character might help a shy child open up?",
+      image: art("clinicians", 2, "puppet friends sitting in a cozy office"),
+    },
+    {
+      title: "Bring families in",
+      body: "Each lesson ends with a talk-about-it question families can use at home, so the learning continues after the visit.",
+      prompt: "How could you share lessons with families?",
+      image: art("clinicians", 3, "a family reading together at home"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Why do the BABES characters help in sessions?",
+      choices: [
+        "Kids can talk about a character's feelings first",
+        "They replace the counselor",
+      ],
+      answer: 0,
+      explain: "Characters give children a safe way to start talking.",
+    },
+    {
+      question: "How does learning continue at home?",
+      choices: ["Talk-about-it questions for families", "It doesn't"],
+      answer: 0,
+      explain: "Every lesson includes questions families can use together.",
+    },
+  ],
+  wrapUp: "Placeholder guide — the full clinician toolkit arrives with the complete platform.",
+};
+
+const educators: Lesson = {
+  id: "educators",
+  title: "BABES in the Classroom",
+  subtitle: "Educators · placeholder guide for grown-ups · about 4 minutes",
+  slides: [
+    {
+      title: "For teachers",
+      body: "BABES lessons are short, visual and built for circle time or a class screen — from preschool through 12th grade.",
+      prompt: "When in your school day could a 5-minute lesson fit?",
+      image: art("educators", 1, "a bright red apple on a teacher's desk"),
+    },
+    {
+      title: "Read-aloud for every reader",
+      body: "Each slide has a read-aloud button, so early readers and English learners can follow along while you lead the discussion.",
+      prompt: "Which students would benefit from read-aloud?",
+      image: art("educators", 2, "a class listening together"),
+    },
+    {
+      title: "Check what stuck",
+      body: "A quick quiz at the end of each lesson shows what students understood, so you know what to revisit.",
+      prompt: "How might you use quiz results in class?",
+      image: art("educators", 3, "a checklist with gold stars"),
+    },
+  ],
+  quiz: [
+    {
+      question: "How long is a typical BABES lesson?",
+      choices: ["About 5 minutes", "A full hour"],
+      answer: 0,
+      explain: "Lessons are short enough for circle time or a class break.",
+    },
+    {
+      question: "What helps early readers follow along?",
+      choices: ["The read-aloud button", "Smaller text"],
+      answer: 0,
+      explain: "Read-aloud lets every child follow the slides.",
+    },
+  ],
+  wrapUp: "Placeholder guide — the full educator toolkit arrives with the complete platform.",
+};
+
+const childrensAdventure: Lesson = {
+  id: "childrens-adventure",
+  title: "My BABES Adventure",
+  subtitle: "Children's Adventure · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Pack your backpack!",
+      body: "You're going on an adventure through BABES World. Every stop teaches you something new about feelings, friends and good choices.",
+      prompt: "Which stop on the map do you want to visit first?",
+      image: art("childrens-adventure", 1, "a bright backpack ready for an adventure"),
+    },
+    {
+      title: "Bring your tools",
+      body: "On this adventure you'll carry special tools: naming feelings, stopping to think, and asking for help.",
+      prompt: "Which tool do you think you'll use the most?",
+      image: art("childrens-adventure", 2, "a backpack with tools spilling out"),
+    },
+    {
+      title: "Friends along the way",
+      body: "Buttons, Bows and all their friends will be with you at every stop. You never have to explore alone.",
+      prompt: "Who would you bring on your adventure?",
+      image: art("childrens-adventure", 3, "friends walking a trail together"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Which is a BABES adventure tool?",
+      choices: ["Naming my feelings", "Keeping secrets"],
+      answer: 0,
+      explain: "Naming feelings is one of the strongest tools you can carry.",
+    },
+    {
+      question: "Do you have to explore BABES World alone?",
+      choices: ["Yes", "No — friends come too"],
+      answer: 1,
+      explain: "Buttons, Bows and friends are with you at every stop.",
+    },
+  ],
+  wrapUp: "Your adventure is just beginning — pick your next stop on the map!",
+};
+
+const communityActivists: Lesson = {
+  id: "community-activists",
+  title: "Champions in the Neighbourhood",
+  subtitle: "Community/Activists · placeholder guide for grown-ups · about 4 minutes",
+  slides: [
+    {
+      title: "For community champions",
+      body: "Volunteers, neighbours and local leaders carry the prevention message beyond the classroom — at events, block clubs and community centres.",
+      prompt: "Where in your community do children gather?",
+      image: art("community-activists", 1, "a megaphone sharing good news"),
+    },
+    {
+      title: "Spread the word",
+      body: "Share BABES at events like Noel Night, back-to-school drives and church gatherings. Families can sign up for updates right on this site.",
+      prompt: "Which upcoming event could feature BABES?",
+      image: art("community-activists", 2, "a community fair with balloons"),
+    },
+    {
+      title: "Be a safe grown-up",
+      body: "Kids notice the grown-ups around them. Being kind, present and drug-free shows children what healthy looks like.",
+      prompt: "How can you be a safe grown-up this week?",
+      image: art("community-activists", 3, "a neighbour waving to children"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Where can community champions share BABES?",
+      choices: ["Local events and gatherings", "Nowhere outside school"],
+      answer: 0,
+      explain: "Prevention works best when the whole community joins in.",
+    },
+    {
+      question: "What do kids learn from the grown-ups around them?",
+      choices: ["What healthy looks like", "Nothing at all"],
+      answer: 0,
+      explain: "Children learn by watching the adults they trust.",
+    },
+  ],
+  wrapUp: "Placeholder guide — the full community toolkit arrives with the complete platform.",
+};
+
+const peerPressurePier: Lesson = {
+  id: "peer-pressure-pier",
+  title: "Saying No and Keeping Friends",
+  subtitle: "Peer Pressure Pier · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Peer Pressure Pier",
+      body: "Peer pressure is when friends push you to do something. Sometimes it's okay, like trying a new game. Sometimes it's not safe.",
+      prompt: "Has a friend ever pushed you to do something?",
+      image: art("peer-pressure-pier", 1, "a speech bubble saying no thanks over the water"),
+    },
+    {
+      title: "Ways to say no",
+      body: 'You can say "No thanks," suggest something else to do, or simply walk away. A real friend will respect your choice.',
+      prompt: 'Practise: "No thanks — want to do ______ instead?"',
+      image: art("peer-pressure-pier", 2, "two friends on a boardwalk choosing a new game"),
+    },
+    {
+      title: "Stick with good friends",
+      body: "Good friends make you feel safe and never push you to hurt yourself or others. If someone keeps pushing, tell a grown-up.",
+      prompt: "What makes someone a good friend?",
+      image: art("peer-pressure-pier", 3, "friends fishing together at the end of a pier"),
+    },
+  ],
+  quiz: [
+    {
+      question: "A friend pushes you to try something unsafe. What can you say?",
+      choices: ['"No thanks"', '"Okay, I guess"'],
+      answer: 0,
+      explain: "You can always say no to something that isn't safe.",
+    },
+    {
+      question: "What does a real friend do when you say no?",
+      choices: ["Respects your choice", "Keeps pushing"],
+      answer: 0,
+      explain: "Real friends respect your choices.",
+    },
+  ],
+  wrapUp: "Saying no to unsafe things is a superpower — and good friends will cheer you on.",
+};
+
+const prizesGalore: Lesson = {
+  id: "prizes-galore",
+  title: "Celebrating Good Choices",
+  subtitle: "Prizes Galore · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Prizes Galore",
+      body: "This is where we celebrate! Every brave step and good choice in BABES World deserves a cheer.",
+      prompt: "What is a good choice you made this week?",
+      image: art("prizes-galore", 1, "a shining gold trophy with a star"),
+    },
+    {
+      title: "Proud of me",
+      body: "The best prize is the proud feeling inside when you do the right thing — even when it's hard.",
+      prompt: 'Finish the sentence: "I am proud of myself for ______."',
+      image: art("prizes-galore", 2, "a child holding a medal and smiling"),
+    },
+    {
+      title: "Cheer for others",
+      body: "When a friend makes a good choice, tell them! Cheering for others helps everyone keep choosing well.",
+      prompt: "Who could you cheer for today?",
+      image: art("prizes-galore", 3, "friends cheering with confetti"),
+    },
+  ],
+  quiz: [
+    {
+      question: "What's the best prize for a good choice?",
+      choices: ["Feeling proud inside", "Candy every time"],
+      answer: 0,
+      explain: "Being proud of yourself lasts longer than any prize.",
+    },
+    {
+      question: "A friend made a good choice. What can you do?",
+      choices: ["Cheer for them", "Ignore it"],
+      answer: 0,
+      explain: "Cheering helps everyone keep choosing well.",
+    },
+  ],
+  wrapUp: "Every good choice is worth celebrating — including yours!",
+};
+
+const partyPark: Lesson = {
+  id: "party-park",
+  title: "Safe and Healthy Fun",
+  subtitle: "Party Park · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Party Park",
+      body: "Balloons, games and music! Party Park is all about having fun in ways that keep everyone safe and healthy.",
+      prompt: "What is your favourite way to have fun?",
+      image: art("party-park", 1, "colourful balloons floating over a park"),
+    },
+    {
+      title: "Fun without harmful things",
+      body: "We don't need anything harmful to have a great time. Dancing, games, snacks and friends are what make a party fun.",
+      prompt: "Name three things that make a party great.",
+      image: art("party-park", 2, "kids dancing and playing games"),
+    },
+    {
+      title: "Know your safe grown-up",
+      body: "At any party or event, know which grown-up you can go to if something feels wrong — and it's always okay to ask to go home.",
+      prompt: "Who is your safe grown-up at a party?",
+      image: art("party-park", 3, "a child holding a grown-up's hand at a party"),
+    },
+  ],
+  quiz: [
+    {
+      question: "What makes a party fun?",
+      choices: ["Friends, games and music", "Harmful things"],
+      answer: 0,
+      explain: "The best fun is safe and healthy fun.",
+    },
+    {
+      question: "Something feels wrong at a party. What can you do?",
+      choices: ["Find your safe grown-up", "Keep it to yourself"],
+      answer: 0,
+      explain: "It's always okay to get help or ask to go home.",
+    },
+  ],
+  wrapUp: "The best parties are the ones where everyone stays safe.",
+};
+
+const teenInstitute: Lesson = {
+  id: "teen-institute",
+  title: "Teens Who Lead",
+  subtitle: "Teen Institute · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Teen Institute",
+      body: "Teen Institute trains older students to become leaders and mentors who help younger kids through BABES World.",
+      prompt: "What makes someone a good leader?",
+      image: art("teen-institute", 1, "a graduation cap with a gold tassel"),
+    },
+    {
+      title: "Younger kids are watching",
+      body: "Little brothers, sisters and neighbours look up to teens. The choices you make show them what's possible.",
+      prompt: "Who looks up to you?",
+      image: art("teen-institute", 2, "a teen walking beside a younger child"),
+    },
+    {
+      title: "Leading by example",
+      body: "Leaders stay drug-free, speak up when something is wrong, and help others find support. You can start leading today.",
+      prompt: "What is one way you could lead this week?",
+      image: art("teen-institute", 3, "a teen speaking to a small group"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Who learns from the choices teens make?",
+      choices: ["Younger kids who look up to them", "Nobody"],
+      answer: 0,
+      explain: "Younger kids watch and learn from older students.",
+    },
+    {
+      question: "Which is leading by example?",
+      choices: ["Speaking up when something is wrong", "Going along with anything"],
+      answer: 0,
+      explain: "Leaders speak up and help others find support.",
+    },
+  ],
+  wrapUp: "Leadership starts with the choices you make every day.",
+};
+
+const safeCity: Lesson = {
+  id: "safe-city",
+  title: "Everyday Healthy Routines",
+  subtitle: "Safe City · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "Welcome to Safe City",
+      body: "In Safe City, healthy habits and good choices are part of everyday life — at home, at school and around town.",
+      prompt: "What helps you feel safe at home?",
+      image: art("safe-city", 1, "a bright little city with a shining sun"),
+    },
+    {
+      title: "Safe places, safe people",
+      body: "Safe places include home, school and the library. Safe people include family, teachers and community helpers like nurses and firefighters.",
+      prompt: "Name a safe place and a safe person in your town.",
+      image: art("safe-city", 2, "friendly buildings along a city street"),
+    },
+    {
+      title: "My daily routine",
+      body: "Waking up, eating breakfast, learning, playing, and getting good sleep — healthy routines help our brains and bodies grow strong.",
+      prompt: "What is your favourite part of your day?",
+      image: art("safe-city", 3, "a sun rising and setting over the city"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Which is a safe person?",
+      choices: ["A teacher", "A stranger who offers you something"],
+      answer: 0,
+      explain: "Teachers, family and community helpers are safe people.",
+    },
+    {
+      question: "Why are healthy routines important?",
+      choices: ["They help us grow strong", "They don't matter"],
+      answer: 0,
+      explain: "Routines help our brains and bodies stay healthy.",
+    },
+  ],
+  wrapUp: "Healthy routines make every day a little safer.",
+};
+
+const buildingACommunity: Lesson = {
+  id: "building-a-community",
+  title: "It Takes a Whole Community",
+  subtitle: "Building a Community · placeholder lesson · about 4 minutes",
+  slides: [
+    {
+      title: "The BABES rainbow",
+      body: "The BABES rainbow has seven colours: Families, Schools, Social Agencies, Churches, Media, Business and Government — all working together.",
+      prompt: "Which part of the rainbow are you in?",
+      image: art("building-a-community", 1, "a bright rainbow arching over the town"),
+    },
+    {
+      title: "Everyone has a part",
+      body: "Families teach at home, schools teach in class, churches and agencies support families, and businesses, media and government help spread the message.",
+      prompt: "How does your family help your community?",
+      image: art("building-a-community", 2, "people from every part of town holding hands"),
+    },
+    {
+      title: "A drug-free community",
+      body: "When every colour of the rainbow works together, we build a community where kids can grow up safe, healthy and drug-free.",
+      prompt: "What is one thing you can do to help?",
+      image: art("building-a-community", 3, "a rainbow leading to a happy neighbourhood"),
+    },
+  ],
+  quiz: [
+    {
+      question: "Which of these is part of the BABES rainbow?",
+      choices: ["Families", "Video games"],
+      answer: 0,
+      explain: "Families are the first colour of the BABES rainbow.",
+    },
+    {
+      question: "What is the rainbow's goal?",
+      choices: ["A drug-free community", "A bigger playground"],
+      answer: 0,
+      explain: "Every colour works together toward a drug-free community.",
+    },
+  ],
+  wrapUp: "It takes every colour of the rainbow to build a healthy community.",
+};
+
 /** Every lesson on the site, looked up by id. */
 export const lessons: Record<string, Lesson> = {
   "feeling-forest": feelingForest,
   "helping-harbor": helpingHarbor,
   "decision-delta": decisionDelta,
+  "coping-canyon": copingCanyon,
+  "divergent-paths": divergentPaths,
+  "prevention-place": preventionPlace,
+  clinicians,
+  educators,
+  "childrens-adventure": childrensAdventure,
+  "community-activists": communityActivists,
+  "peer-pressure-pier": peerPressurePier,
+  "prizes-galore": prizesGalore,
+  "party-park": partyPark,
+  "teen-institute": teenInstitute,
+  "safe-city": safeCity,
+  "building-a-community": buildingACommunity,
 };
 
 /** Helper used by the lesson viewer. */

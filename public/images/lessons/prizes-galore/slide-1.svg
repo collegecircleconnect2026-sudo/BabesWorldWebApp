@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <rect width="800" height="600" fill="#fde4f0"/>
+  <circle cx="140" cy="100" r="52" fill="#ffffff" opacity="0.55"/>
+  <path d="M110 78 L114 86 L122 90 L114 94 L110 102 L106 94 L98 90 L106 86 Z" fill="#fff" opacity="0.8"/>
+  <path d="M690 98 L694 106 L702 110 L694 114 L690 122 L686 114 L678 110 L686 106 Z" fill="#fff" opacity="0.8"/>
+  <path d="M200 138 L204 146 L212 150 L204 154 L200 162 L196 154 L188 150 L196 146 Z" fill="#fff" opacity="0.8"/>
+  <path d="M720 198 L724 206 L732 210 L724 214 L720 222 L716 214 L708 210 L716 206 Z" fill="#fff" opacity="0.8"/>
+  <path d="M520 128 L524 136 L532 140 L524 144 L520 152 L516 144 L508 140 L516 136 Z" fill="#fff" opacity="0.8"/>
+  <path d="M300 58 L304 66 L312 70 L304 74 L300 82 L296 74 L288 70 L296 66 Z" fill="#fff" opacity="0.8"/>
+  <path d="M0 430 Q200 308 400 420 T800 400 L800 600 L0 600 Z" fill="#f6b6d3"/>
+  <path d="M0 500 Q220 400 440 500 T800 480 L800 600 L0 600 Z" fill="#e489b5" opacity="0.9"/>
+  
+  <ellipse cx="400" cy="505" rx="170" ry="18" fill="#241e3a" opacity="0.12"/>
+  <g transform="translate(400 330)">
+    <path d="M-85 -110 H85 V-30 Q85 50 0 60 Q-85 50 -85 -30 Z" fill="#ffd66b" stroke="#241e3a" stroke-width="6" stroke-linejoin="round"/>
+    <g fill="none" stroke="#241e3a" stroke-width="6"><path d="M-85 -85 Q-150 -85 -130 -25 Q-115 10 -75 5"/><path d="M85 -85 Q150 -85 130 -25 Q115 10 75 5"/></g>
+    <rect x="-18" y="58" width="36" height="40" fill="#d9ad3c" stroke="#241e3a" stroke-width="5"/>
+    <rect x="-70" y="95" width="140" height="38" rx="8" fill="#8a5a35" stroke="#241e3a" stroke-width="5"/>
+    <polygon points="0,-90 13,-60 45,-58 20,-38 28,-6 0,-24 -28,-6 -20,-38 -45,-58 -13,-60" fill="#fff"/>
+  </g>
+  <rect x="300" y="548" width="200" height="34" rx="17" fill="#ffffff" opacity="0.85"/>
+  <text x="400" y="571" text-anchor="middle" font-family="Nunito, Verdana, sans-serif" font-size="17" font-weight="700" fill="#514a6b">Placeholder art</text>
+</svg>

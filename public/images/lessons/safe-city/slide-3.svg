@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img">
+  <rect width="800" height="600" fill="#dcebfa"/>
+  <circle cx="400" cy="100" r="52" fill="#ffffff" opacity="0.55"/>
+  <path d="M690 98 L694 106 L702 110 L694 114 L690 122 L686 114 L678 110 L686 106 Z" fill="#fff" opacity="0.8"/>
+  <path d="M600 58 L604 66 L612 70 L604 74 L600 82 L596 74 L588 70 L596 66 Z" fill="#fff" opacity="0.8"/>
+  <path d="M720 198 L724 206 L732 210 L724 214 L720 222 L716 214 L708 210 L716 206 Z" fill="#fff" opacity="0.8"/>
+  <path d="M80 218 L84 226 L92 230 L84 234 L80 242 L76 234 L68 230 L76 226 Z" fill="#fff" opacity="0.8"/>
+  <path d="M300 58 L304 66 L312 70 L304 74 L300 82 L296 74 L288 70 L296 66 Z" fill="#fff" opacity="0.8"/>
+  <path d="M0 430 Q200 324 400 420 T800 400 L800 600 L0 600 Z" fill="#a9cbee"/>
+  <path d="M0 500 Q220 400 440 500 T800 480 L800 600 L0 600 Z" fill="#79a9dc" opacity="0.9"/>
+  
+  <ellipse cx="400" cy="505" rx="170" ry="18" fill="#241e3a" opacity="0.12"/>
+  <g transform="translate(400 330)">
+    <g stroke="#241e3a" stroke-width="5" stroke-linejoin="round">
+      <rect x="-170" y="-20" width="90" height="150" fill="#2d6f94"/>
+      <rect x="-80" y="-110" width="95" height="240" fill="#e5484d"/>
+      <rect x="15" y="-60" width="80" height="190" fill="#ffd66b"/>
+      <rect x="95" y="0" width="80" height="130" fill="#3f9b5c"/>
+    </g>
+    <g fill="#fff" opacity="0.85">
+      <rect x="-150" y="5" width="22" height="22"/><rect x="-120" y="5" width="22" height="22"/><rect x="-150" y="45" width="22" height="22"/><rect x="-120" y="45" width="22" height="22"/>
+      <rect x="-60" y="-85" width="22" height="22"/><rect x="-25" y="-85" width="22" height="22"/><rect x="-60" y="-45" width="22" height="22"/><rect x="-25" y="-45" width="22" height="22"/><rect x="-60" y="-5" width="22" height="22"/><rect x="-25" y="-5" width="22" height="22"/>
+      <rect x="35" y="-35" width="40" height="18"/><rect x="35" y="5" width="40" height="18"/><rect x="35" y="45" width="40" height="18"/>
+      <rect x="115" y="25" width="40" height="18"/><rect x="115" y="65" width="40" height="18"/>
+    </g>
+  </g>
+  <rect x="300" y="548" width="200" height="34" rx="17" fill="#ffffff" opacity="0.85"/>
+  <text x="400" y="571" text-anchor="middle" font-family="Nunito, Verdana, sans-serif" font-size="17" font-weight="700" fill="#514a6b">Placeholder art</text>
+</svg>

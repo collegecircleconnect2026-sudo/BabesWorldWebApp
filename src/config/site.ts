@@ -47,7 +47,7 @@ export const site = {
   heroButtonLabel: "Explore the Map",
 
   /** Secondary hero button (scrolls to the sample lesson). */
-  heroSecondaryButtonLabel: "See a sample lesson",
+  heroSecondaryButtonLabel: "See the lessons",
 
   /**
    * Logo. Drop your real logo into `public/images/` and point to it here,
@@ -65,14 +65,14 @@ export const site = {
       navLabel: "The Map",
       title: "Explore the BABES World map",
       intro:
-        "Every place on the map is a stop on the journey — from Coping Canyon to the rainbow that builds a drug-free community. The Feeling Forest, Helping Harbor and Decision Delta are open to explore today, each with a lesson and quiz; every other stop opens in the complete platform.",
+        "Every place on the map is a stop on the journey — from Coping Canyon to the rainbow that builds a drug-free community. Every stop has a lesson and quiz, unlocked with a member access key from your school or BABES program.",
     },
     lesson: {
       id: "lesson",
-      navLabel: "Sample lesson",
+      navLabel: "Lessons",
       title: "Inside a BABES World lesson",
       intro:
-        "Every lesson is a short set of slides with big pictures, simple words and a read-aloud button so early readers can follow along — then a quick quiz to check what stuck.",
+        "Every lesson is a short set of slides with big pictures, simple words and a read-aloud button so early readers can follow along — then a quick quiz to check what stuck. Enter your member access key to unlock them.",
     },
     progress: {
       id: "progress",
@@ -168,7 +168,7 @@ export const site = {
     },
     {
       name: "Lesson player + quizzes",
-      detail: "Slides, read-aloud and a check-in quiz. 3 sample lessons live.",
+      detail: "Slides, read-aloud and a check-in quiz. 3 sample lessons + 13 placeholder lessons, one for every stop.",
       status: "live",
       href: "/#lesson",
     },
@@ -180,7 +180,7 @@ export const site = {
     },
     {
       name: "Member access (family login)",
-      detail: "Families unlock lessons with an access key from their school or program.",
+      detail: "Lessons are locked until a family enters an access key. Demo key works today; real per-family keys come next.",
       status: "preview",
       href: "/access",
     },
@@ -192,7 +192,7 @@ export const site = {
     },
     {
       name: "Full lesson library",
-      detail: "Every stop on the map, preschool through 12th grade, with progress tracking.",
+      detail: "Real BABES curriculum loaded into every stop, preschool through 12th grade.",
       status: "planned",
     },
   ],

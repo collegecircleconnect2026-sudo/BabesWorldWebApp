@@ -2,18 +2,9 @@
 
 import { useRef, useState } from "react";
 
-/** The key that unlocks the preview dashboard in this demo. */
-const DEMO_KEY = "BABES-DEMO-2026";
+import { DEMO_KEY, formatKey, useMemberAccess } from "@/lib/memberAccess";
 
-type Status = "idle" | "checking" | "error" | "unlocked";
-
-/** Formats typing into groups like ABCD-EFGH-1234 and uppercases it. */
-function formatKey(raw: string) {
-  return raw
-    .toUpperCase()
-    .replace(/[^A-Z0-9-]/g, "")
-    .slice(0, 20);
-}
+type Status = "idle" | "checking" | "error";
 
 const previewLessons = [
   { icon: "🌳", name: "Feeling Forest", done: 100 },
@@ -23,11 +14,12 @@ const previewLessons = [
 ];
 
 /**
- * Access-key entry with a pretend "unlock". Nothing is sent anywhere: the
- * key is compared with the demo key in the browser. Real accounts arrive
- * with the full platform.
+ * Access-key entry. A working key unlocks every lesson on the site and is
+ * remembered on this device (see `src/lib/memberAccess.ts`). Demo only: the
+ * key is checked in the browser. Real accounts arrive with the full platform.
  */
 export default function AccessKeyForm() {
+  const { unlocked, unlock, lock } = useMemberAccess();
   const [key, setKey] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const inputRef = useRef<HTMLInputElement>(null);
@@ -42,8 +34,8 @@ export default function AccessKeyForm() {
     }
     setStatus("checking");
     window.setTimeout(() => {
-      if (key === DEMO_KEY) {
-        setStatus("unlocked");
+      if (unlock(key)) {
+        setStatus("idle");
         window.setTimeout(() => headingRef.current?.focus(), 0);
       } else {
         setStatus("error");
@@ -52,7 +44,7 @@ export default function AccessKeyForm() {
     }, 700);
   }
 
-  if (status === "unlocked") {
+  if (unlocked) {
     return (
       <div className="animate-fade-up rounded-blob bg-white p-6 shadow-xl ring-1 ring-navy/10 sm:p-8">
         <div className="flex items-center justify-between gap-3">
@@ -64,6 +56,7 @@ export default function AccessKeyForm() {
             onClick={() => {
               setKey("");
               setStatus("idle");
+              lock();
             }}
             className="rounded-full px-3 py-2 text-sm font-bold text-ink-soft transition hover:bg-cream hover:text-navy"
           >
@@ -78,8 +71,9 @@ export default function AccessKeyForm() {
           Welcome back, Rivera family
         </h2>
         <p className="mt-2 text-ink-soft">
-          Sample family dashboard — the full platform will show each child's
-          real progress here.
+          Every lesson on the map is now unlocked on this device. (Sample
+          family dashboard — the full platform will show each child's real
+          progress here.)
         </p>
 
         <ul className="mt-6 grid list-none gap-3">
@@ -202,8 +196,8 @@ export default function AccessKeyForm() {
       <div className="mt-6 rounded-2xl bg-gold/15 px-4 py-3 text-sm leading-relaxed">
         <p className="font-bold">Demo only</p>
         <p className="mt-0.5 text-ink-soft">
-          Real family accounts are part of the full platform. To preview the
-          unlocked dashboard, use the key{" "}
+          Real family accounts are part of the full platform. To unlock the
+          lessons in this demo, use the key{" "}
           <button
             type="button"
             onClick={() => {
